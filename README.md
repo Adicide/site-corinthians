@@ -9,5 +9,5 @@ Esse repositório serve para o projeto final da disciplina de Autoria Web, focad
 ## Recursos que vão usados
 - HTML;
 - CSS;
-- JavaScript.
-- Figma;
+- JavaScript;
+- Figma.
