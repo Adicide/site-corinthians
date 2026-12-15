@@ -1,26 +1,35 @@
-.container_titulos {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 20px;
+.bloco_cinza {
+    max-width: 90rem;
+    text-align: left;
 }
 
-.categoria_titulos {
-    margin-bottom: 30px;
+.tabela-titulos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.25rem;
+    font-size: 0.95rem;
 }
 
-.categoria_titulos h2 {
+.tabela-titulos th, .tabela-titulos td {
+    padding: 0.625rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabela-titulos th {
+    background-color: #f4f4f4;
+    color: #222222;
+    font-weight: bold;
+}
+
+.tabela-titulos tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.tabela-titulos caption {
+    caption-side: top;
+    padding: 0.625rem;
+    font-weight: bold;
+    text-align: left;
     color: #D71E25;
-    border-bottom: 2px solid #D71E25;
-    margin-bottom: 15px;
-    padding-bottom: 5px;
-}
-
-.categoria_titulos ul {
-    list-style: none;
-    padding-left: 10px;
-}
-
-.categoria_titulos li {
-    margin-bottom: 5px;
-    font-size: 1.1rem;
 }
