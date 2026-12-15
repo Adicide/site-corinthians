@@ -1,0 +1,455 @@
+/* Banner superior */
+#introducao {
+    min-height: 20rem;
+    padding: 3rem 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Seção principal escura */
+.jogos-secao {
+    background-color: #050505;
+    color: #ffffff;
+    padding: 4rem 6% 5rem 6%;
+}
+
+.jogos-container {
+    max-width: 72rem;
+    margin: 0 auto 4.5rem auto;
+}
+
+.jogos-container:last-child {
+    margin-bottom: 0;
+}
+
+/* Cabeçalhos de seção */
+.secao-cabecalho {
+    text-align: center;
+    margin-bottom: 2.25rem;
+}
+
+.secao-tag {
+    display: block;
+    color: #D71E25;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12rem;
+    margin-bottom: 0.4rem;
+}
+
+.secao-titulo {
+    font-family: 'Inter', sans-serif;
+    font-size: 2.15rem;
+    font-weight: 900;
+    letter-spacing: 0.08rem;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.sinal-mais {
+    color: #D71E25;
+}
+
+/* ==================== ABAS DAS TABELAS ==================== */
+.abas-tabela {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.aba-btn {
+    background-color: #161616;
+    color: #b5b5b5;
+    border: 1px solid #2e2e2e;
+    border-radius: 0.45rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 800;
+    letter-spacing: 0.06rem;
+    padding: 0.65rem 1.35rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.aba-btn:hover {
+    color: #ffffff;
+    border-color: #D71E25;
+}
+
+.aba-btn.ativo {
+    background-color: #D71E25;
+    color: #ffffff;
+    border-color: #D71E25;
+    box-shadow: 0 4px 14px rgba(215, 30, 37, 0.4);
+}
+
+.tabela-painel {
+    display: none;
+}
+
+.tabela-painel.ativo {
+    display: block;
+}
+
+/* ==================== TABELA DE CLASSIFICAÇÃO ==================== */
+.tabela-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 0.75rem;
+    border: 1px solid #262626;
+    background-color: #141414;
+    box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.45);
+}
+
+.tabela-classificacao {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.92rem;
+}
+
+.tabela-classificacao thead {
+    background-color: #1f1f1f;
+    border-bottom: 2px solid #D71E25;
+}
+
+.tabela-classificacao th {
+    padding: 0.95rem 0.75rem;
+    color: #a3a3a3;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.06rem;
+    text-align: center;
+}
+
+.tabela-classificacao th.col-clube {
+    text-align: left;
+    padding-left: 1.25rem;
+}
+
+.tabela-classificacao td {
+    padding: 0.82rem 0.75rem;
+    text-align: center;
+    border-bottom: 1px solid #222222;
+    color: #e5e5e5;
+}
+
+.tabela-classificacao tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.tabela-classificacao tbody tr:hover {
+    background-color: #202020;
+}
+
+/* Faixa lateral de classificação */
+.tabela-classificacao td.pos {
+    font-weight: 800;
+    width: 3.5rem;
+    border-left: 5px solid transparent;
+}
+
+.faixa-azul td.pos {
+    border-left-color: #2563eb;
+}
+
+.faixa-laranja td.pos {
+    border-left-color: #f97316;
+}
+
+.faixa-verde td.pos {
+    border-left-color: #16a34a;
+}
+
+.faixa-vermelha td.pos {
+    border-left-color: #D71E25;
+}
+
+.tabela-classificacao td.clube {
+    text-align: left;
+    padding-left: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-weight: 600;
+}
+
+.tabela-classificacao td.pts {
+    font-weight: 900;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.mini-escudo {
+    width: 1.45rem;
+    height: 1.45rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Destaque da linha do Corinthians */
+.linha-corinthians {
+    background: linear-gradient(90deg, rgba(215, 30, 37, 0.24) 0%, rgba(35, 35, 35, 0.92) 100%) !important;
+}
+
+.linha-corinthians td {
+    color: #ffffff;
+}
+
+/* Legenda com cubinhos coloridos */
+.tabela-legenda {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.25rem;
+    padding: 0.9rem 1.25rem;
+    background-color: #121212;
+    border: 1px solid #242424;
+    border-radius: 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #dcdcdc;
+}
+
+.tabela-legenda span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cubo {
+    width: 0.85rem;
+    height: 0.85rem;
+    border-radius: 3px;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.cubo.azul {
+    background-color: #2563eb;
+}
+
+.cubo.laranja {
+    background-color: #f97316;
+}
+
+.cubo.verde {
+    background-color: #16a34a;
+}
+
+.cubo.vermelho {
+    background-color: #D71E25;
+}
+
+/* ==================== FILTROS DE COMPETIÇÃO ==================== */
+.jogos-filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.35rem;
+}
+
+.jogo-filtro-btn {
+    background: transparent;
+    border: none;
+    color: #8c8c8c;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05rem;
+    padding: 0.5rem 0.95rem;
+    cursor: pointer;
+    transition: color 0.25s ease;
+}
+
+.jogo-filtro-btn:hover,
+.jogo-filtro-btn.ativo {
+    color: #ffffff;
+}
+
+.jogo-filtro-btn.ativo {
+    border-bottom: 2px solid #D71E25;
+}
+
+/* ==================== CARDS DO CALENDÁRIO ==================== */
+.calendario-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+.jogo-card {
+    background: linear-gradient(135deg, #242424 0%, #141414 100%);
+    border: 1px solid #2a2a2a;
+    border-left: 5px solid #D71E25;
+    border-radius: 0.75rem;
+    padding: 1.2rem 1.65rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.jogo-card:hover {
+    transform: translateY(-3px);
+    border-color: #D71E25;
+    box-shadow: 0 0.6rem 1.5rem rgba(215, 30, 37, 0.18);
+}
+
+/* Coluna esquerda: status, competição e data */
+.jogo-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+    min-width: 14.5rem;
+}
+
+.jogo-badge {
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.06rem;
+    padding: 0.22rem 0.55rem;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+.status-proximo {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.status-vitoria {
+    background-color: rgba(34, 197, 94, 0.18);
+    color: #4ade80;
+    border: 1px solid rgba(74, 222, 128, 0.35);
+}
+
+.status-empate {
+    background-color: rgba(250, 204, 21, 0.15);
+    color: #facc15;
+    border: 1px solid rgba(250, 204, 21, 0.35);
+}
+
+.status-derrota {
+    background-color: rgba(215, 30, 37, 0.2);
+    color: #f87171;
+    border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+.jogo-competicao {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #a3a3a3;
+}
+
+.jogo-data {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+/* Centro: Confronto e Placar */
+.jogo-confronto {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.15rem;
+}
+
+.time-box {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-weight: 800;
+    font-size: 0.98rem;
+    letter-spacing: 0.03rem;
+    min-width: 11.5rem;
+}
+
+.time-box.mandante {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+.time-box.visitante {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.time-box img {
+    width: 2.15rem;
+    height: 2.15rem;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.placar-box {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #0b0b0b;
+    border: 1px solid #2d2d2d;
+    padding: 0.45rem 0.95rem;
+    border-radius: 0.45rem;
+    white-space: nowrap;
+}
+
+.placar-box .gols {
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: #ffffff;
+}
+
+.placar-box .gols small {
+    font-size: 0.85rem;
+    color: #b5b5b5;
+}
+
+.placar-box .vs {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #D71E25;
+}
+
+/* Direita: Estádio */
+.jogo-local {
+    min-width: 14rem;
+    text-align: right;
+    font-size: 0.82rem;
+    color: #b5b5b5;
+}
+
+/* Responsividade */
+@media (max-width: 960px) {
+    .jogo-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.35rem;
+    }
+
+    .jogo-meta {
+        align-items: center;
+        min-width: auto;
+    }
+
+    .jogo-local {
+        text-align: center;
+        min-width: auto;
+    }
+
+    .time-box {
+        min-width: auto;
+        font-size: 0.9rem;
+    }
+}

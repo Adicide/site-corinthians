@@ -41,6 +41,18 @@ main {
     flex-direction: column;
 }
 
+/* Animação de entrada do cabeçalho */
+@keyframes descerHeader {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 header {
     position: absolute;
     top: 0;
@@ -53,18 +65,28 @@ header {
     padding: 0.625rem 3.125rem;
     background-color: #f4f4f4;
     font-family: 'Big Noodle Titling', 'Inter', sans-serif;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.15);
+    animation: descerHeader 0.6s ease-out;
 }
 
+/* Animações da Logo e Título */
 .logo-container a {
     display: flex;
     align-items: center;
     text-decoration: none;
     color: inherit;
+    transition: transform 0.3s ease;
 }
 
 .logo-container img {
     height: 7.5rem;
     margin-right: 1.25rem;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), filter 0.3s ease;
+}
+
+.logo-container a:hover img {
+    transform: scale(1.08) rotate(-4deg);
+    filter: drop-shadow(0 0.35rem 0.5rem rgba(0, 0, 0, 0.25));
 }
 
 .logo-text h1 {
@@ -72,6 +94,7 @@ header {
     line-height: 0.9;
     font-weight: 900;
     letter-spacing: -0.0625rem;
+    transition: color 0.3s ease, transform 0.3s ease;
 }
 
 .logo-text h2 {
@@ -79,8 +102,18 @@ header {
     font-weight: 300;
     text-transform: uppercase;
     letter-spacing: 0.125rem;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
 }
 
+.logo-container a:hover .logo-text h1 {
+    color: #D71E25;
+}
+
+.logo-container a:hover .logo-text h2 {
+    letter-spacing: 0.2rem;
+}
+
+/* Animações dos links de navegação */
 nav ul {
     display: flex;
     list-style: none;
@@ -91,10 +124,38 @@ nav ul li {
 }
 
 nav ul li a {
+    position: relative;
+    display: inline-block;
     text-decoration: none;
     color: black;
     font-size: 1.2rem;
     font-weight: 500;
+    padding: 0.35rem 0;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #D71E25;
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #D71E25;
+    transform: translateY(-3px);
+}
+
+nav ul li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
 }
 
 #introducao {
@@ -110,7 +171,8 @@ nav ul li a {
     align-items: flex-start;
     padding: 5rem 3.125rem;
     color: white;
-    text-align: left;
+    text-align: center;
+    margin-bottom: 40px;
 }
 
 #introducao h3 {
@@ -163,8 +225,58 @@ footer {
     color: white;
 }
 
+/* Contêiner e botões flutuantes de Subir e Descer (todas as páginas) */
+#nav-flutuante {
+    position: fixed;
+    bottom: 1.75rem;
+    right: 1.75rem;
+    z-index: 1500;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.btn-scroll {
+    width: 3.1rem;
+    height: 3.1rem;
+    border-radius: 50%;
+    border: 2px solid #D71E25;
+    background-color: #1c1c1c;
+    color: #ffffff;
+    font-size: 1.15rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.85);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-scroll.visivel {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+#btn-topo:hover {
+    background-color: #D71E25;
+    border-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+#btn-baixo:hover {
+    background-color: #D71E25;
+    border-color: #ffffff;
+    transform: translateY(3px);
+}
 
 #introducao {
-    text-align: center;
-    margin-bottom: 40px;
+    /* Atualiza o caminho da imagem para a subpasta estrutura-site e usa filtro escuro para destacar o título TIMÃO */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.8)), url('imgs/estrutura-site/torcida_corinthians.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }

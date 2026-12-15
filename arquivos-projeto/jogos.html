@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Lucas Gabriel, Vitor Carvalho">
+    <meta name="description" content="Tabelas de classificação e calendário de jogos do Sport Club Corinthians Paulista.">
+    <title>Jogos e Tabelas - SPORT CLUB CORINTHIANS PAULISTA</title>
+    <link rel="stylesheet" href="principal.css">
+    <link rel="stylesheet" href="jogos.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Escudo do Corinthians">
+                <div class="logo-text">
+                    <h2>Sport Club</h2>
+                    <h1>CORINTHIANS</h1>
+                    <h2>Paulista</h2>
+                </div>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="titulos.html">Títulos</a></li>
+                <li><a href="elenco.html">Elenco</a></li>
+                <li><a href="idolos.html">Ídolos</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="introducao">
+            <h3>Tabelas e Calendário do</h3>
+            <h1 class="timao-titulo">TIMÃO</h1>
+        </section>
+
+        <section class="jogos-secao">
+            <!-- ==================== TABELAS DE CLASSIFICAÇÃO ==================== -->
+            <div class="jogos-container">
+                <div class="secao-cabecalho">
+                    <span class="secao-tag">CLASSIFICAÇÃO OFICIAL</span>
+                    <h2 class="secao-titulo"><span class="sinal-mais">+</span> TABELAS DOS CAMPEONATOS</h2>
+
+                    <div class="abas-tabela">
+                        <button class="aba-btn ativo" data-tabela="tab-brasileirao">BRASILEIRÃO</button>
+                        <button class="aba-btn" data-tabela="tab-libertadores">LIBERTADORES</button>
+                        <button class="aba-btn" data-tabela="tab-paulistao">PAULISTÃO</button>
+                    </div>
+                </div>
+
+                <!-- ==================== TABELA 1: BRASILEIRÃO ==================== -->
+                <div id="tab-brasileirao" class="tabela-painel ativo">
+                    <div class="tabela-wrapper">
+                        <table class="tabela-classificacao">
+                            <thead>
+                                <tr>
+                                    <th>POS</th>
+                                    <th class="col-clube">CLUBE</th>
+                                    <th title="Pontos">P</th>
+                                    <th title="Jogos">J</th>
+                                    <th title="Vitórias">V</th>
+                                    <th title="Empates">E</th>
+                                    <th title="Derrotas">D</th>
+                                    <th title="Gols Pró">GP</th>
+                                    <th title="Gols Contra">GC</th>
+                                    <th title="Saldo de Gols">SG</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="faixa-azul">
+                                    <td class="pos">1º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-flamengo-corinthians.webp" alt="Flamengo" class="mini-escudo">Flamengo</td>
+                                    <td class="pts">82</td><td>38</td><td>24</td><td>10</td><td>4</td><td>76</td><td>33</td><td>+43</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">2º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-palmeiras-corinthians.png" alt="Palmeiras" class="mini-escudo">Palmeiras</td>
+                                    <td class="pts">75</td><td>38</td><td>21</td><td>12</td><td>5</td><td>65</td><td>30</td><td>+35</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">3º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-cruzeiro-corinthians.png" alt="Cruzeiro" class="mini-escudo">Cruzeiro</td>
+                                    <td class="pts">72</td><td>38</td><td>22</td><td>6</td><td>10</td><td>63</td><td>52</td><td>+11</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">4º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-fluminense-corinthians.jpg" alt="Fluminense" class="mini-escudo">Fluminense</td>
+                                    <td class="pts">63</td><td>38</td><td>18</td><td>9</td><td>11</td><td>58</td><td>45</td><td>+13</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">5º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-bahia-corinthians.png" alt="Bahia" class="mini-escudo">Bahia</td>
+                                    <td class="pts">60</td><td>38</td><td>16</td><td>12</td><td>10</td><td>54</td><td>48</td><td>+6</td>
+                                </tr>
+                                <tr class="faixa-laranja">
+                                    <td class="pos">6º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-athletico-paranaense-corinthians.svg" alt="Athletico Paranaense" class="mini-escudo">Athletico Paranaense</td>
+                                    <td class="pts">58</td><td>38</td><td>16</td><td>10</td><td>12</td><td>57</td><td>51</td><td>+6</td>
+                                </tr>
+                                <tr class="faixa-laranja">
+                                    <td class="pos">7º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-santos-corinthians.png" alt="Santos" class="mini-escudo">Santos</td>
+                                    <td class="pts">56</td><td>38</td><td>15</td><td>11</td><td>12</td><td>58</td><td>53</td><td>+5</td>
+                                </tr>
+                                <tr class="faixa-verde">
+                                    <td class="pos">8º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-bragantino-corinthians.png" alt="Bragantino" class="mini-escudo">Bragantino</td>
+                                    <td class="pts">53</td><td>38</td><td>15</td><td>11</td><td>12</td><td>48</td><td>43</td><td>+5</td>
+                                </tr>
+                                <tr class="faixa-verde">
+                                    <td class="pos">9º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-vasco-corinthians.png" alt="Vasco" class="mini-escudo">Vasco</td>
+                                    <td class="pts">53</td><td>38</td><td>15</td><td>8</td><td>15</td><td>52</td><td>52</td><td>0</td>
+                                </tr>
+                                <tr class="faixa-verde">
+                                    <td class="pos">10º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-atletico-mineiro-corinthians.png" alt="Atlético-MG" class="mini-escudo">Atlético-MG</td>
+                                    <td class="pts">52</td><td>38</td><td>14</td><td>10</td><td>14</td><td>46</td><td>45</td><td>+1</td>
+                                </tr>
+                                <tr class="faixa-verde">
+                                    <td class="pos">11º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-sao-paulo-corinthians.png" alt="São Paulo" class="mini-escudo">São Paulo</td>
+                                    <td class="pts">49</td><td>38</td><td>13</td><td>10</td><td>15</td><td>44</td><td>43</td><td>+1</td>
+                                </tr>
+                                <tr class="faixa-verde linha-corinthians">
+                                    <td class="pos">12º</td>
+                                    <td class="clube"><img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians" class="mini-escudo"><strong>Corinthians</strong></td>
+                                    <td class="pts">47</td><td>38</td><td>12</td><td>11</td><td>15</td><td>47</td><td>44</td><td>+3</td>
+                                </tr>
+                                <tr class="faixa-verde">
+                                    <td class="pos">13º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-coritiba-corinthians.webp" alt="Coritiba" class="mini-escudo">Coritiba</td>
+                                    <td class="pts">47</td><td>38</td><td>12</td><td>11</td><td>15</td><td>44</td><td>55</td><td>-11</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">14º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-vitoria-corinthians.png" alt="Vitória" class="mini-escudo">Vitória</td>
+                                    <td class="pts">44</td><td>38</td><td>12</td><td>8</td><td>18</td><td>44</td><td>60</td><td>-16</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">15º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-mirassol-corinthians.png" alt="Mirassol" class="mini-escudo">Mirassol</td>
+                                    <td class="pts">44</td><td>38</td><td>11</td><td>11</td><td>16</td><td>42</td><td>50</td><td>-8</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">16º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-gremio-corinthians.png" alt="Grêmio" class="mini-escudo">Grêmio</td>
+                                    <td class="pts">44</td><td>38</td><td>11</td><td>11</td><td>16</td><td>42</td><td>50</td><td>-8</td>
+                                </tr>
+                                <tr class="faixa-vermelha">
+                                    <td class="pos">17º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-botafogo-corinthians.jpg" alt="Botafogo" class="mini-escudo">Botafogo</td>
+                                    <td class="pts">43</td><td>38</td><td>11</td><td>10</td><td>17</td><td>48</td><td>64</td><td>-16</td>
+                                </tr>
+                                <tr class="faixa-vermelha">
+                                    <td class="pos">18º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-internacional-corinthians.svg" alt="Internacional" class="mini-escudo">Internacional</td>
+                                    <td class="pts">41</td><td>38</td><td>10</td><td>11</td><td>17</td><td>44</td><td>52</td><td>-8</td>
+                                </tr>
+                                <tr class="faixa-vermelha">
+                                    <td class="pos">19º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-remo-corinthians.png" alt="Remo" class="mini-escudo">Remo</td>
+                                    <td class="pts">32</td><td>38</td><td>7</td><td>11</td><td>20</td><td>42</td><td>67</td><td>-25</td>
+                                </tr>
+                                <tr class="faixa-vermelha">
+                                    <td class="pos">20º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-chapecoense-corinthians.png" alt="Chapecoense" class="mini-escudo">Chapecoense</td>
+                                    <td class="pts">25</td><td>38</td><td>5</td><td>10</td><td>23</td><td>37</td><td>74</td><td>-37</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tabela-legenda">
+                        <span><i class="cubo azul"></i> Libertadores</span>
+                        <span><i class="cubo laranja"></i> Pré-Libertadores</span>
+                        <span><i class="cubo verde"></i> Sul-Americana</span>
+                        <span><i class="cubo vermelho"></i> Rebaixamento</span>
+                    </div>
+                </div>
+
+                <!-- ==================== TABELA 2: LIBERTADORES ==================== -->
+                <div id="tab-libertadores" class="tabela-painel">
+                    <div class="tabela-wrapper">
+                        <table class="tabela-classificacao">
+                            <thead>
+                                <tr>
+                                    <th>POS</th>
+                                    <th class="col-clube">CLUBE</th>
+                                    <th title="Pontos">P</th>
+                                    <th title="Jogos">J</th>
+                                    <th title="Vitórias">V</th>
+                                    <th title="Empates">E</th>
+                                    <th title="Derrotas">D</th>
+                                    <th title="Gols Pró">GP</th>
+                                    <th title="Gols Contra">GC</th>
+                                    <th title="Saldo de Gols">SG</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="faixa-azul linha-corinthians">
+                                    <td class="pos">1º</td>
+                                    <td class="clube"><img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians" class="mini-escudo"><strong>Corinthians</strong></td>
+                                    <td class="pts">11</td><td>6</td><td>3</td><td>2</td><td>1</td><td>8</td><td>4</td><td>+4</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">2º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-platense-corinthians.png" alt="Platense" class="mini-escudo">Platense</td>
+                                    <td class="pts">10</td><td>6</td><td>3</td><td>1</td><td>2</td><td>8</td><td>7</td><td>+1</td>
+                                </tr>
+                                <tr class="faixa-laranja">
+                                    <td class="pos">3º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-santa-fe-corinthians.png" alt="Santa Fe" class="mini-escudo">Santa Fe</td>
+                                    <td class="pts">8</td><td>6</td><td>3</td><td>1</td><td>2</td><td>6</td><td>7</td><td>-1</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">4º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-penarol-corinthians.webp" alt="Peñarol" class="mini-escudo">Peñarol</td>
+                                    <td class="pts">3</td><td>6</td><td>0</td><td>3</td><td>3</td><td>4</td><td>8</td><td>-4</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tabela-legenda">
+                        <span><i class="cubo azul"></i> Classificado para o Mata-Mata</span>
+                        <span><i class="cubo laranja"></i> Sul-Americana</span>
+                    </div>
+                </div>
+
+                <!-- ==================== TABELA 3: PAULISTÃO ==================== -->
+                <div id="tab-paulistao" class="tabela-painel">
+                    <div class="tabela-wrapper">
+                        <table class="tabela-classificacao">
+                            <thead>
+                                <tr>
+                                    <th>POS</th>
+                                    <th class="col-clube">CLUBE</th>
+                                    <th title="Pontos">P</th>
+                                    <th title="Jogos">J</th>
+                                    <th title="Vitórias">V</th>
+                                    <th title="Empates">E</th>
+                                    <th title="Derrotas">D</th>
+                                    <th title="Gols Pró">GP</th>
+                                    <th title="Gols Contra">GC</th>
+                                    <th title="Saldo de Gols">SG</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="faixa-azul">
+                                    <td class="pos">1º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-novorizontino-corinthians.webp" alt="Novorizontino" class="mini-escudo">Novorizontino</td>
+                                    <td class="pts">16</td><td>8</td><td>5</td><td>1</td><td>2</td><td>16</td><td>10</td><td>+6</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">2º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-palmeiras-corinthians.png" alt="Palmeiras" class="mini-escudo">Palmeiras</td>
+                                    <td class="pts">16</td><td>8</td><td>5</td><td>1</td><td>2</td><td>8</td><td>7</td><td>+1</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">3º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-bragantino-corinthians.png" alt="Bragantino" class="mini-escudo">Bragantino</td>
+                                    <td class="pts">16</td><td>8</td><td>4</td><td>4</td><td>0</td><td>14</td><td>2</td><td>+12</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">4º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-portuguesa-corinthians.png" alt="Portuguesa" class="mini-escudo">Portuguesa</td>
+                                    <td class="pts">15</td><td>8</td><td>5</td><td>0</td><td>3</td><td>11</td><td>7</td><td>+4</td>
+                                </tr>
+                                <tr class="faixa-azul linha-corinthians">
+                                    <td class="pos">5º</td>
+                                    <td class="clube"><img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians" class="mini-escudo"><strong>Corinthians</strong></td>
+                                    <td class="pts">14</td><td>8</td><td>4</td><td>2</td><td>2</td><td>10</td><td>6</td><td>+4</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">6º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-sao-paulo-corinthians.png" alt="São Paulo" class="mini-escudo">São Paulo</td>
+                                    <td class="pts">13</td><td>8</td><td>4</td><td>1</td><td>3</td><td>11</td><td>12</td><td>-1</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">7º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-capivariano-corinthians.png" alt="Capivariano" class="mini-escudo">Capivariano</td>
+                                    <td class="pts">13</td><td>8</td><td>4</td><td>1</td><td>3</td><td>7</td><td>10</td><td>-3</td>
+                                </tr>
+                                <tr class="faixa-azul">
+                                    <td class="pos">8º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-santos-corinthians.png" alt="Santos" class="mini-escudo">Santos</td>
+                                    <td class="pts">12</td><td>8</td><td>3</td><td>3</td><td>2</td><td>12</td><td>7</td><td>+5</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">9º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-guarani-corinthians.webp" alt="Guarani" class="mini-escudo">Guarani</td>
+                                    <td class="pts">12</td><td>8</td><td>3</td><td>3</td><td>2</td><td>6</td><td>7</td><td>-1</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">10º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-botafogo-sp-corinthians.png" alt="Botafogo-SP" class="mini-escudo">Botafogo-SP</td>
+                                    <td class="pts">11</td><td>8</td><td>3</td><td>2</td><td>3</td><td>5</td><td>9</td><td>-4</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">11º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-mirassol-corinthians.png" alt="Mirassol" class="mini-escudo">Mirassol</td>
+                                    <td class="pts">8</td><td>8</td><td>2</td><td>2</td><td>4</td><td>10</td><td>8</td><td>+2</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">12º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-primavera-corinthians.png" alt="Primavera" class="mini-escudo">Primavera</td>
+                                    <td class="pts">8</td><td>8</td><td>2</td><td>2</td><td>4</td><td>14</td><td>15</td><td>-1</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">13º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-sao-bernardo-corinthians.jpg" alt="São Bernardo" class="mini-escudo">São Bernardo</td>
+                                    <td class="pts">8</td><td>8</td><td>2</td><td>2</td><td>4</td><td>8</td><td>10</td><td>-2</td>
+                                </tr>
+                                <tr>
+                                    <td class="pos">14º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-noroeste-corinthians.png" alt="Noroeste" class="mini-escudo">Noroeste</td>
+                                    <td class="pts">8</td><td>8</td><td>1</td><td>5</td><td>2</td><td>11</td><td>11</td><td>0</td>
+                                </tr>
+                                <tr class="faixa-vermelha">
+                                    <td class="pos">15º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-velo-clube-corinthians.png" alt="Velo Clube" class="mini-escudo">Velo Clube</td>
+                                    <td class="pts">5</td><td>8</td><td>1</td><td>2</td><td>5</td><td>2</td><td>13</td><td>-11</td>
+                                </tr>
+                                <tr class="faixa-vermelha">
+                                    <td class="pos">16º</td>
+                                    <td class="clube"><img src="imgs/escudos/escudo-ponte-preta-corinthians.png" alt="Ponte Preta" class="mini-escudo">Ponte Preta</td>
+                                    <td class="pts">1</td><td>8</td><td>0</td><td>1</td><td>7</td><td>3</td><td>14</td><td>-11</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="tabela-legenda">
+                        <span><i class="cubo azul"></i> Classificado para as Quartas de Final</span>
+                        <span><i class="cubo vermelho"></i> Rebaixamento</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== CALENDÁRIO DE JOGOS ==================== -->
+            <div class="jogos-container">
+                <div class="secao-cabecalho">
+                    <span class="secao-tag">CONFRONTOS DO CORINTHIANS</span>
+                    <h2 class="secao-titulo"><span class="sinal-mais">+</span> CALENDÁRIO E RESULTADOS</h2>
+
+                    <div class="jogos-filtros">
+                        <button class="jogo-filtro-btn ativo" data-filtro="todos">TODOS OS JOGOS</button>
+                        <button class="jogo-filtro-btn" data-filtro="proximos">PRÓXIMOS JOGOS (PAULISTÃO 2027)</button>
+                        <button class="jogo-filtro-btn" data-filtro="brasileirao">ÚLTIMOS BRASILEIRÃO</button>
+                        <button class="jogo-filtro-btn" data-filtro="libertadores">ÚLTIMOS LIBERTADORES</button>
+                        <button class="jogo-filtro-btn" data-filtro="paulistao-2026">ÚLTIMOS PAULISTÃO 2026</button>
+                    </div>
+                </div>
+
+                <div class="calendario-lista">
+
+                    <!-- ==================== PRÓXIMOS JOGOS (PAULISTÃO 2027) ==================== -->
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">PRÓXIMO JOGO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 1ª RODADA</span>
+                            <span class="jogo-data">10/01/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-novorizontino-corinthians.webp" alt="Novorizontino">
+                                <span>NOVORIZONTINO</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 2ª RODADA</span>
+                            <span class="jogo-data">13/01/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>NOROESTE</span>
+                                <img src="imgs/escudos/escudo-noroeste-corinthians.png" alt="Noroeste">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Estádio Alfredo de Castilho (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 3ª RODADA</span>
+                            <span class="jogo-data">17/01/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>SÃO PAULO</span>
+                                <img src="imgs/escudos/escudo-sao-paulo-corinthians.png" alt="São Paulo">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>MorumBIS (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 4ª RODADA</span>
+                            <span class="jogo-data">20/01/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-capivariano-corinthians.png" alt="Capivariano">
+                                <span>CAPIVARIANO</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 5ª RODADA</span>
+                            <span class="jogo-data">24/01/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-santos-corinthians.png" alt="Santos">
+                                <span>SANTOS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 6ª RODADA</span>
+                            <span class="jogo-data">31/01/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>PALMEIRAS</span>
+                                <img src="imgs/escudos/escudo-palmeiras-corinthians.png" alt="Palmeiras">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Nubank Parque (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 7ª RODADA</span>
+                            <span class="jogo-data">06/02/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-primavera-corinthians.png" alt="Primavera">
+                                <span>PRIMAVERA</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="proximos">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-proximo">AGENDADO</span>
+                            <span class="jogo-competicao">PAULISTÃO 2027 &bull; 8ª RODADA</span>
+                            <span class="jogo-data">14/02/2027</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>BOTAFOGO-SP</span>
+                                <img src="imgs/escudos/escudo-botafogo-sp-corinthians.png" alt="Botafogo-SP">
+                            </div>
+                            <div class="placar-box"><span class="vs">X</span></div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Arena Nicnet (F)</span></div>
+                    </article>
+
+                    <!-- ==================== ÚLTIMOS 5 JOGOS DO BRASILEIRÃO ==================== -->
+                    <article class="jogo-card" data-categoria="brasileirao">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">VITÓRIA</span>
+                            <span class="jogo-competicao">BRASILEIRÃO &bull; 38ª RODADA</span>
+                            <span class="jogo-data">02/12/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>REMO</span>
+                                <img src="imgs/escudos/escudo-remo-corinthians.png" alt="Remo">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">3</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Mangueirão (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="brasileirao">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">VITÓRIA</span>
+                            <span class="jogo-competicao">BRASILEIRÃO &bull; 37ª RODADA</span>
+                            <span class="jogo-data">29/11/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">3</span><span class="vs">X</span><span class="gols">1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-gremio-corinthians.png" alt="Grêmio">
+                                <span>GRÊMIO</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="brasileirao">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-empate">EMPATE</span>
+                            <span class="jogo-competicao">BRASILEIRÃO &bull; 36ª RODADA</span>
+                            <span class="jogo-data">25/11/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>ATLÉTICO-MG</span>
+                                <img src="imgs/escudos/escudo-atletico-mineiro-corinthians.png" alt="Atlético Mineiro">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">1</span><span class="vs">X</span><span class="gols">1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Arena MRV (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="brasileirao">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">VITÓRIA</span>
+                            <span class="jogo-competicao">BRASILEIRÃO &bull; 35ª RODADA</span>
+                            <span class="jogo-data">18/11/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">4</span><span class="vs">X</span><span class="gols">0</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-botafogo-corinthians.jpg" alt="Botafogo">
+                                <span>BOTAFOGO</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="brasileirao">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-empate">EMPATE</span>
+                            <span class="jogo-competicao">BRASILEIRÃO &bull; 34ª RODADA</span>
+                            <span class="jogo-data">04/11/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>SÃO PAULO</span>
+                                <img src="imgs/escudos/escudo-sao-paulo-corinthians.png" alt="São Paulo">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">0</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Vila Belmiro (F)</span></div>
+                    </article>
+
+                    <!-- ==================== ÚLTIMOS 5 JOGOS DA LIBERTADORES ==================== -->
+                    <article class="jogo-card" data-categoria="libertadores">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-derrota">DERROTA</span>
+                            <span class="jogo-competicao">LIBERTADORES &bull; QUARTAS (VOLTA)</span>
+                            <span class="jogo-data">16/09/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-estudiantes-corinthians.png" alt="Estudiantes">
+                                <span>ESTUDIANTES</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="libertadores">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-empate">EMPATE</span>
+                            <span class="jogo-competicao">LIBERTADORES &bull; QUARTAS (IDA)</span>
+                            <span class="jogo-data">09/09/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>ESTUDIANTES</span>
+                                <img src="imgs/escudos/escudo-estudiantes-corinthians.png" alt="Estudiantes">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">1</span><span class="vs">X</span><span class="gols">1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Estádio Jorge Luis Hirschi (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="libertadores">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">VITÓRIA</span>
+                            <span class="jogo-competicao">LIBERTADORES &bull; OITAVAS (VOLTA)</span>
+                            <span class="jogo-data">20/08/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">1</span><span class="vs">X</span><span class="gols">0</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-rosario-central-corinthians.png" alt="Rosario Central">
+                                <span>ROSARIO CENTRAL</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="libertadores">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-empate">EMPATE</span>
+                            <span class="jogo-competicao">LIBERTADORES &bull; OITAVAS (IDA)</span>
+                            <span class="jogo-data">13/08/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>ROSARIO CENTRAL</span>
+                                <img src="imgs/escudos/escudo-rosario-central-corinthians.png" alt="Rosario Central">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">0</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Estádio Gigante de Arroyito (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="libertadores">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-derrota">DERROTA</span>
+                            <span class="jogo-competicao">LIBERTADORES &bull; GRUPOS (6ª RODADA)</span>
+                            <span class="jogo-data">27/05/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">2</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-platense-corinthians.png" alt="Platense">
+                                <span>PLATENSE</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <!-- ==================== ÚLTIMOS 5 JOGOS DO PAULISTÃO 2026 ==================== -->
+                    <article class="jogo-card" data-categoria="paulistao-2026">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-derrota">DERROTA</span>
+                            <span class="jogo-competicao">PAULISTÃO 2026 &bull; SEMIFINAL</span>
+                            <span class="jogo-data">28/02/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>NOVORIZONTINO</span>
+                                <img src="imgs/escudos/escudo-novorizontino-corinthians.webp" alt="Novorizontino">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">1</span><span class="vs">X</span><span class="gols">0</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Estádio Dr. Jorge Ismael de Biasi (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="paulistao-2026">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">PÊNALTIS (8-7)</span>
+                            <span class="jogo-competicao">PAULISTÃO 2026 &bull; QUARTAS</span>
+                            <span class="jogo-data">22/02/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>PORTUGUESA</span>
+                                <img src="imgs/escudos/escudo-portuguesa-corinthians.png" alt="Portuguesa">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">1 <small>(7)</small></span><span class="vs">X</span><span class="gols"><small>(8)</small> 1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Canindé (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="paulistao-2026">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">VITÓRIA</span>
+                            <span class="jogo-competicao">PAULISTÃO 2026 &bull; 8ª RODADA</span>
+                            <span class="jogo-data">15/02/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>SÃO BERNARDO</span>
+                                <img src="imgs/escudos/escudo-sao-bernardo-corinthians.jpg" alt="São Bernardo">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                                <span>CORINTHIANS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Estádio Municipal 1º de Maio (F)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="paulistao-2026">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-derrota">DERROTA</span>
+                            <span class="jogo-competicao">PAULISTÃO 2026 &bull; 7ª RODADA</span>
+                            <span class="jogo-data">08/02/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">0</span><span class="vs">X</span><span class="gols">1</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-palmeiras-corinthians.png" alt="Palmeiras">
+                                <span>PALMEIRAS</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                    <article class="jogo-card" data-categoria="paulistao-2026">
+                        <div class="jogo-meta">
+                            <span class="jogo-badge status-vitoria">VITÓRIA</span>
+                            <span class="jogo-competicao">PAULISTÃO 2026 &bull; 6ª RODADA</span>
+                            <span class="jogo-data">05/02/2026</span>
+                        </div>
+                        <div class="jogo-confronto">
+                            <div class="time-box mandante">
+                                <span>CORINTHIANS</span>
+                                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Corinthians">
+                            </div>
+                            <div class="placar-box">
+                                <span class="gols">3</span><span class="vs">X</span><span class="gols">0</span>
+                            </div>
+                            <div class="time-box visitante">
+                                <img src="imgs/escudos/escudo-capivariano-corinthians.png" alt="Capivariano">
+                                <span>CAPIVARIANO</span>
+                            </div>
+                        </div>
+                        <div class="jogo-local"><span>Neo Química Arena (C)</span></div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por <span id="desenvolvedores">Lucas Gabriel e Vitor Carvalho.</span></p>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Troca de abas entre as tabelas (Brasileirão, Libertadores, Paulistão)
+            const abasBtn = document.querySelectorAll(".aba-btn");
+            const paineisTabela = document.querySelectorAll(".tabela-painel");
+
+            abasBtn.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    abasBtn.forEach((b) => b.classList.remove("ativo"));
+                    paineisTabela.forEach((p) => p.classList.remove("ativo"));
+
+                    btn.classList.add("ativo");
+                    const alvo = btn.getAttribute("data-tabela");
+                    document.getElementById(alvo).classList.add("ativo");
+                });
+            });
+
+            // Filtro dos cards de jogos por competição/status
+            const filtroBtns = document.querySelectorAll(".jogo-filtro-btn");
+            const jogoCards = document.querySelectorAll(".jogo-card");
+
+            filtroBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    filtroBtns.forEach((b) => b.classList.remove("ativo"));
+                    btn.classList.add("ativo");
+
+                    const filtro = btn.getAttribute("data-filtro");
+
+                    jogoCards.forEach((card) => {
+                        if (filtro === "todos" || card.getAttribute("data-categoria") === filtro) {
+                            card.style.display = "flex";
+                        } else {
+                            card.style.display = "none";
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

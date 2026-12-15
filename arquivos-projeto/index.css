@@ -1,0 +1,339 @@
+/* Hero Section aprimorada */
+#introducao.hero-home {
+    min-height: 78vh;
+    background-image: linear-gradient(to bottom, rgba(5, 5, 5, 0.55), rgba(5, 5, 5, 0.88)), url('imgs/estrutura-site/torcida_corinthians.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 8%;
+}
+
+.hero-conteudo {
+    max-width: 48rem;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: rgba(215, 30, 37, 0.9);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12rem;
+    padding: 0.35rem 0.95rem;
+    border-radius: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitulo {
+    color: #e2e2e2;
+    font-size: 1.12rem;
+    line-height: 1.6;
+    margin: 1rem auto 2rem auto;
+    max-width: 38rem;
+}
+
+.hero-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-primario,
+.btn-secundario {
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.04rem;
+    padding: 0.85rem 1.75rem;
+    border-radius: 0.4rem;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-primario {
+    background-color: #D71E25;
+    color: #ffffff;
+    box-shadow: 0 0.4rem 1.2rem rgba(215, 30, 37, 0.4);
+}
+
+.btn-primario:hover {
+    background-color: #b5161c;
+    transform: translateY(-3px);
+}
+
+.btn-secundario {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(4px);
+}
+
+.btn-secundario:hover {
+    background-color: #ffffff;
+    color: #111111;
+    transform: translateY(-3px);
+}
+
+/* Etiquetas de seção */
+.secao-tag {
+    display: inline-block;
+    color: #D71E25;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+/* Bloco Sobre + Números */
+.bloco_cinza {
+    max-width: 62rem;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.bloco_cinza h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.bloco_cinza p {
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+}
+
+.destaques-clube {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 1.15rem;
+    margin-top: 2rem;
+}
+
+.destaque-item {
+    background: linear-gradient(145deg, #2e2e2e, #1c1c1c);
+    padding: 1.5rem 1.25rem;
+    border-radius: 0.75rem;
+    border-top: 4px solid #D71E25;
+    box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.destaque-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.8rem 1.5rem rgba(215, 30, 37, 0.2);
+}
+
+.destaque-item h3 {
+    color: #ffffff;
+    font-size: 2.2rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 0.35rem;
+}
+
+.destaque-item span {
+    display: block;
+    color: #D71E25;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.08rem;
+    margin-bottom: 0.4rem;
+}
+
+.destaque-item p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    color: #cccccc;
+}
+
+/* Vitrine Neo Química Arena */
+.arena-destaque {
+    max-width: 62rem;
+    margin: 3rem auto;
+    background: linear-gradient(135deg, #181818, #0d0d0d);
+    color: #ffffff;
+    border-radius: 1rem;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    border: 1px solid #2b2b2b;
+    box-shadow: 0 0.75rem 1.75rem rgba(0, 0, 0, 0.25);
+}
+
+.arena-img {
+    min-height: 19rem;
+    overflow: hidden;
+}
+
+.arena-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.arena-destaque:hover .arena-img img {
+    transform: scale(1.05);
+}
+
+.arena-info {
+    padding: 2.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.arena-info h2 {
+    font-size: 1.85rem;
+    margin-bottom: 0.85rem;
+    color: #ffffff;
+}
+
+.arena-info p {
+    color: #d4d4d4;
+    line-height: 1.6;
+    font-size: 0.98rem;
+    margin-bottom: 1.25rem;
+}
+
+.arena-dados {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid #333333;
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.92rem;
+    color: #e6e6e6;
+}
+
+.arena-dados strong {
+    color: #D71E25;
+}
+
+/* Cards de Navegação */
+.explorar-secao {
+    max-width: 62rem;
+    margin: 3rem auto 1rem auto;
+}
+
+.explorar-header {
+    text-align: center;
+    margin-bottom: 1.75rem;
+}
+
+.titulo-explorar {
+    font-size: 1.9rem;
+    margin: 0;
+}
+
+.cards-navegacao {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+    text-align: left;
+}
+
+.card-nav {
+    flex: 1 1 17rem;
+    max-width: 19.5rem;
+    position: relative;
+    background: linear-gradient(145deg, #242424, #141414);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 1.65rem 1.45rem;
+    border-radius: 0.75rem;
+    border: 1px solid #2b2b2b;
+    border-bottom: 4px solid #D71E25;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-nav:hover {
+    transform: translateY(-6px);
+    border-color: #D71E25;
+    box-shadow: 0 0.75rem 1.6rem rgba(215, 30, 37, 0.22);
+}
+
+.card-numero {
+    font-size: 0.85rem;
+    font-weight: 900;
+    color: #D71E25;
+    letter-spacing: 0.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-nav h3 {
+    color: #ffffff;
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+}
+
+.card-nav p {
+    font-size: 0.94rem;
+    line-height: 1.5;
+    color: #cccccc;
+    margin-bottom: 1.25rem;
+}
+
+.card-link {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #D71E25;
+    transition: transform 0.2s ease;
+}
+
+.card-nav:hover .card-link {
+    transform: translateX(4px);
+}
+
+.card-link {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #D71E25;
+    transition: transform 0.2s ease;
+}
+
+.card-nav:hover .card-link {
+    transform: translateX(4px);
+}
+
+/* Link de contato no rodapé */
+.footer-contato {
+    color: #D71E25;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer-contato:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    #introducao.hero-home {
+        min-height: 65vh;
+    }
+
+    .arena-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .arena-img {
+        min-height: 14rem;
+    }
+
+    .arena-info {
+        padding: 1.5rem;
+    }
+}

@@ -1,39 +1,148 @@
-.bloco_cinza {
-    max-width: 56.25rem;
-    text-align: left;
+/* Cabeçalho introdutório da página */
+.idolos-intro {
+    max-width: 50rem;
+    margin: 0 auto 3rem auto;
+    text-align: center;
+    background-color: #2b2b2b;
+    color: #ffffff;
+    padding: 1.75rem 2rem;
+    border-radius: 1.25rem;
+    border-bottom: 5px solid #D71E25;
+    box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.18);
 }
 
-.idolos-intro {
-    text-align: center;
-    margin-bottom: 0.625rem;
+.idolos-intro h2 {
+    font-family: 'Big Noodle Titling', 'Inter', sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: 0.06rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
 }
 
 .idolos-intro p {
-    margin-bottom: 0;
-}
-
-.idolos-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.25rem;
-    padding: 1.25rem 0;
-}
-
-.idolo-card {
-    background: #f4f4f4;
-    color: #222222;
-    padding: 1.25rem;
-    border-radius: 0.5rem;
-}
-
-.idolo-nome {
-    color: #D71E25;
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
-    text-align: center;
-}
-
-.idolo-descricao {
-    font-size: 1rem;
+    font-size: 1.05rem;
+    color: #dcdcdc;
     line-height: 1.5;
+}
+
+/* Grade de Cards dos Ídolos */
+.idolos-grid {
+    max-width: 72rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+    padding: 0.5rem 0 2rem 0;
+}
+
+/* Card horizontal (foto vertical à esquerda + texto à direita) */
+.idolo-card {
+    background: linear-gradient(145deg, #3c3c3c, #2c2c2c);
+    color: #ffffff;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    min-height: 17.5rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 6px solid #D71E25;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.idolo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.35);
+}
+
+/* Moldura vertical da foto à esquerda */
+.idolo-img {
+    flex: 0 0 42%;
+    overflow: hidden;
+    background-color: #141414;
+}
+
+.idolo-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.idolo-img img.foto-topo {
+    object-position: center 5%;
+}
+
+.idolo-img img.foto-centro {
+    object-position: center 25%;
+}
+
+.idolo-card:hover .idolo-img img {
+    transform: scale(1.06);
+}
+
+/* Área de texto à direita */
+.idolo-texto {
+    flex: 1;
+    padding: 1.5rem 1.65rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.idolo-tag {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #D71E25;
+    color: #ffffff;
+    font-family: 'Big Noodle Titling', 'Inter', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.06rem;
+    padding: 0.22rem 0.7rem;
+    border-radius: 0.35rem;
+    margin-bottom: 0.65rem;
+    box-shadow: 0 2px 6px rgba(215, 30, 37, 0.4);
+}
+
+.idolo-texto h2 {
+    color: #ffffff;
+    font-size: 1.45rem;
+    margin-bottom: 0.65rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid rgba(215, 30, 37, 0.7);
+}
+
+.idolo-texto p {
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: #ececec;
+    margin: 0;
+}
+
+/* Responsividade */
+@media (max-width: 960px) {
+    .idolos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .idolo-card {
+        flex-direction: column;
+        border-left: 1px solid rgba(255, 255, 255, 0.08);
+        border-top: 6px solid #D71E25;
+    }
+
+    .idolo-img {
+        flex: none;
+        height: 18rem;
+    }
+
+    .idolo-texto {
+        padding: 1.4rem;
+    }
 }

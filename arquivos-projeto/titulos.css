@@ -1,35 +1,241 @@
-.bloco_cinza {
-    max-width: 90rem;
-    text-align: left;
+/* Introdução da página de Títulos */
+.titulos-intro {
+    max-width: 55rem;
+    margin: 0 auto 3rem auto;
+    text-align: center;
+    background-color: #2b2b2b;
+    color: #ffffff;
+    padding: 1.75rem 2.25rem;
+    border-radius: 1.25rem;
+    border-bottom: 5px solid #D71E25;
+    box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.18);
 }
 
-.tabela-titulos {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 1.25rem;
-    font-size: 0.95rem;
+.titulos-intro h2 {
+    font-family: 'Big Noodle Titling', 'Inter', sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: 0.06rem;
+    margin-bottom: 0.6rem;
+    color: #ffffff;
 }
 
-.tabela-titulos th, .tabela-titulos td {
-    padding: 0.625rem;
-    text-align: left;
-    border-bottom: 1px solid #ddd;
+.titulos-intro p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #e0e0e0;
 }
 
-.tabela-titulos th {
-    background-color: #f4f4f4;
-    color: #222222;
-    font-weight: bold;
+/* Seções de cada categoria (Internacionais, Nacionais, etc.) */
+.categoria-secao {
+    max-width: 65rem;
+    margin: 0 auto 4rem auto;
 }
 
-.tabela-titulos tr:nth-child(even) {
-    background-color: #fafafa;
+.categoria-secao:last-child {
+    margin-bottom: 1rem;
 }
 
-.tabela-titulos caption {
-    caption-side: top;
-    padding: 0.625rem;
-    font-weight: bold;
-    text-align: left;
+.titulo-categoria {
+    font-family: 'Big Noodle Titling', 'Inter', sans-serif;
+    font-size: 2.4rem;
     color: #D71E25;
+    font-weight: 900;
+    letter-spacing: 0.08rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #D71E25;
+    text-transform: uppercase;
+}
+
+/* Resumo antes dos cards estaduais */
+.estaduais-resumo {
+    background-color: #363636;
+    color: #f4f4f4;
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+    border-left: 5px solid #D71E25;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.estaduais-resumo p + p {
+    margin-top: 0.85rem;
+}
+
+.estaduais-resumo strong {
+    color: #ffffff;
+}
+
+/* Lista e Cards de Títulos (mesmo padrão visual da História) */
+.titulos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+}
+
+.titulo-card {
+    background: linear-gradient(145deg, #3c3c3c, #2c2c2c);
+    color: #ffffff;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    display: flex;
+    align-items: stretch;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-left: 6px solid #D71E25;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.titulo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.35);
+}
+
+/* Alterna o lado da imagem nos cards pares */
+.titulo-card:nth-child(even) {
+    flex-direction: row-reverse;
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+    border-right: 6px solid #D71E25;
+}
+
+.titulo-img {
+    flex: 0 0 42%;
+    min-height: 17rem;
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.titulo-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.titulo-card:hover .titulo-img img {
+    transform: scale(1.06);
+}
+
+.titulo-texto {
+    flex: 1;
+    padding: 1.85rem 2.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.titulo-ano {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #D71E25;
+    color: #ffffff;
+    font-family: 'Big Noodle Titling', 'Inter', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.08rem;
+    padding: 0.2rem 0.8rem;
+    border-radius: 0.35rem;
+    margin-bottom: 0.65rem;
+}
+
+.titulo-texto h3 {
+    font-size: 1.55rem;
+    color: #ffffff;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid rgba(215, 30, 37, 0.7);
+}
+
+.titulo-texto h3 strong {
+    font-weight: 800;
+}
+
+/* Destaque em negrito escuro conforme solicitado para 1990 e 1998 */
+.titulo-texto h3 strong.titulo-preto {
+    color: #111111;
+    background-color: #f4f4f4;
+    padding: 0.15rem 0.6rem;
+    border-radius: 0.35rem;
+    display: inline-block;
+}
+
+.titulo-texto p {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: #ececec;
+    margin: 0;
+}
+
+/* Grade de Outros Títulos */
+.outros-titulos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.outro-titulo-box {
+    background-color: #2f2f2f;
+    color: #f0f0f0;
+    padding: 1.75rem;
+    border-radius: 1rem;
+    border-top: 5px solid #D71E25;
+    box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.outro-titulo-box h3 {
+    color: #D71E25;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.outro-titulo-box h3.subtitulo-box {
+    margin-top: 1.5rem;
+}
+
+.outro-titulo-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.outro-titulo-box ul li {
+    position: relative;
+    padding-left: 1.1rem;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: #e2e2e2;
+}
+
+.outro-titulo-box ul li::before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    color: #D71E25;
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .titulo-card,
+    .titulo-card:nth-child(even) {
+        flex-direction: column;
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
+        border-left: 1px solid rgba(255, 255, 255, 0.08);
+        border-top: 6px solid #D71E25;
+    }
+
+    .titulo-img {
+        flex: none;
+        height: 15rem;
+    }
+
+    .titulo-texto {
+        padding: 1.5rem;
+    }
 }

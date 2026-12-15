@@ -4,15 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Lucas Gabriel, Vitor Carvalho">
-    <meta name="description" content="Site do Corinthians feito como projeto final da disciplina de Autoria Web.">
+    <meta name="description" content="Site oficial dedicado ao Sport Club Corinthians Paulista: história, títulos, elenco e ídolos.">
     <title>SPORT CLUB CORINTHIANS PAULISTA</title>
     <link rel="stylesheet" href="principal.css">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
     <header>
         <div class="logo-container">
             <a href="index.html">
-                <img src="imgs/logo_corinthians.png" alt="Escudo do Corinthians">
+                <img src="imgs/estrutura-site/logo_corinthians.png" alt="Escudo do Corinthians">
                 <div class="logo-text">
                     <h2>Sport Club</h2>
                     <h1>CORINTHIANS</h1>
@@ -20,41 +21,126 @@
                 </div>
             </a>
         </div>
-
         <nav>
             <ul>
                 <li><a href="historia.html">História</a></li>
                 <li><a href="titulos.html">Títulos</a></li>
                 <li><a href="elenco.html">Elenco</a></li>
                 <li><a href="idolos.html">Ídolos</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section id="introducao">
-            <h3>Seja bem-vindo ao site do</h3>
-            <h1 class="timao-titulo">TIMÃO</h1>
+        <!-- HERO SECTION -->
+        <section id="introducao" class="hero-home">
+            <div class="hero-conteudo">
+                <span class="hero-badge">DESDE 1910 &bull; SÃO PAULO - SP</span>
+                <h3>Bem-vindo ao</h3>
+                <h1 class="timao-titulo">TIMÃO</h1>
+                <p class="hero-subtitulo">Mais de um século de raça, tradição, conquistas mundiais e a força incomparável da Fiel Torcida.</p>
+                <div class="hero-botoes">
+                    <a href="historia.html" class="btn-primario">Conhecer a História &rsaquo;</a>
+                    <a href="elenco.html" class="btn-secundario">Elenco Atual</a>
+                </div>
+            </div>
         </section>
 
+        <!-- SEÇÃO SOBRE + NÚMEROS -->
         <div class="bloco_branco">
             <div class="bloco_cinza">
-                <p>O <strong>Sport Club Corinthians Paulista</strong>, carinhosamente chamado de 
-                <strong>Timão</strong>, foi fundado em 1º de setembro de 1910 por um grupo de operários. Com uma das torcid
-                as mais apaixonadas do mundo, o Corinthians é conhecido por sua garra e raça em campo.</p>
-                
-                <p>O clube possui uma das maiores estruturas do futebol brasileiro, incluindo a modern
-                a <strong>Neo Química Arena</strong>, palco de jogos históricos. Além disso, o Corinthians é o primeir
-                o clube brasileiro a conquistar o <strong>Mundial de Clubes da FIFA</strong>, em 2000, e o <strong>bic
-                ampeão</strong> em 2012.</p>
+                <span class="secao-tag">IDENTIDADE ALVINEGRA</span>
+                <h2>O Time do Povo</h2>
+                <p>Fundado em 1º de setembro de 1910 por cinco operários sob a luz de um lampião no bairro do Bom Retiro, o Sport Club Corinthians Paulista nasceu com o propósito de ser o clube dos trabalhadores e da massa — tornando-se uma das maiores potências do futebol mundial.</p>
+
+                <div class="destaques-clube">
+                    <div class="destaque-item">
+                        <h3>1910</h3>
+                        <span>FUNDAÇÃO</span>
+                        <p>Nascido no Bom Retiro</p>
+                    </div>
+                    <div class="destaque-item">
+                        <h3>2x</h3>
+                        <span>MUNDIAL FIFA</span>
+                        <p>2000 e invicto em 2012</p>
+                    </div>
+                    <div class="destaque-item">
+                        <h3>7x</h3>
+                        <span>BRASILEIRÃO</span>
+                        <p>Hegemonia nacional</p>
+                    </div>
+                    <div class="destaque-item">
+                        <h3>31x</h3>
+                        <span>PAULISTÃO</span>
+                        <p>Maior campeão estadual</p>
+                    </div>
+                </div>
             </div>
-        </div>
+
+            <!-- VITRINE NEO QUÍMICA ARENA -->
+            <section class="arena-destaque">
+                <div class="arena-img">
+                    <img src="imgs/historia/neo-quimica-arena-corinthians.jpg" alt="Neo Química Arena - Casa do Corinthians">
+                </div>
+                <div class="arena-info">
+                    <span class="secao-tag">A CASA DO POVO</span>
+                    <h2>Neo Química Arena</h2>
+                    <p>Inaugurada em 2014 em Itaquera, na Zona Leste de São Paulo, a arena tornou-se um caldeirão temido pelos adversários e palco de grandes noites históricas da Fiel.</p>
+                    <ul class="arena-dados">
+                        <li><strong>Capacidade:</strong> ~48.905 torcedores</li>
+                        <li><strong>Inauguração:</strong> 18 de maio de 2014</li>
+                        <li><strong>Localização:</strong> Itaquera, São Paulo - SP</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- NAVEGAÇÃO PELO SITE -->
+            <section class="explorar-secao">
+               <section class="explorar-secao">
+                <div class="explorar-header">
+                    <span class="secao-tag">NAVEGUE PELO PORTAL</span>
+                    <h2 class="titulo-explorar">Explore o Universo Alvinegro</h2>
+                </div>
+
+                <div class="cards-navegacao">
+                    <a href="historia.html" class="card-nav">
+                        <span class="card-numero">01</span>
+                        <h3>História</h3>
+                        <p>Da fundação sob o lampião em 1910 à Invasão Corinthiana, Democracia e os desafios atuais.</p>
+                        <span class="card-link">Acessar linha do tempo &rarr;</span>
+                    </a>
+                    <a href="titulos.html" class="card-nav">
+                        <span class="card-numero">02</span>
+                        <h3>Títulos</h3>
+                        <p>Explore a sala de troféus: Mundiais, Libertadores, Brasileirões, Copas do Brasil e Paulistões.</p>
+                        <span class="card-link">Ver conquistas &rarr;</span>
+                    </a>
+                    <a href="elenco.html" class="card-nav">
+                        <span class="card-numero">03</span>
+                        <h3>Elenco</h3>
+                        <p>Confira todos os jogadores por posição, idade, altura e valor de mercado na temporada.</p>
+                        <span class="card-link">Conhecer plantel &rarr;</span>
+                    </a>
+                    <a href="idolos.html" class="card-nav">
+                        <span class="card-numero">04</span>
+                        <h3>Ídolos</h3>
+                        <p>Relembre os craques eternizados na história do clube, de Neco e Sócrates a Cássio.</p>
+                        <span class="card-link">Ver lendas &rarr;</span>
+                    </a>
+                    <a href="jogos.html" class="card-nav">
+                        <span class="card-numero">05</span>
+                        <h3>Jogos e Tabela</h3>
+                        <p>Acompanhe a classificação do Timão no Brasileirão, resultados e próximos confrontos.</p>
+                        <span class="card-link">Ver calendário &rarr;</span>
+                    </a>
+                </div>
+            </section>
     </main>
 
     <footer>
-        <p>Desenvolvido por <span id="desenvolvedores">Lucas Gabriel e Vitor Carvalho.</span></p>
+        <p>Desenvolvido por <span id="desenvolvedores">Lucas Gabriel e Vitor Carvalho.</span> | <a href="contato.html" class="footer-contato">Fale Conosco</a></p>
     </footer>
-
     <script src="main.js"></script>
 </body>
 </html>
