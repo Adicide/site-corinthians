@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Lucas Gabriel, Vitor Carvalho">
+    <meta name="description" content="Elenco do Corinthians - site do projeto final.">
+    <title>Elenco - SPORT CLUB CORINTHIANS PAULISTA</title>
+    <link rel="stylesheet" href="principal.css">
+    <link rel="stylesheet" href="elenco.css">
+    <style>
+        .elenco-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 20px; }
+        .jogador-card { background: #f4f4f4; padding: 15px; border-radius: 8px; text-align: center; }
+        .bloco_cinza { padding: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="imgs/logo_corinthians.png" alt="Escudo do Corinthians">
+                <div class="logo-text">
+                    <h2>Sport Club</h2>
+                    <h1>CORINTHIANS</h1>
+                    <h2>Paulista</h2>
+                </div>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="titulos.html">Títulos</a></li>
+                <li><a href="elenco.html">Elenco</a></li>
+                <li><a href="idolos.html">Ídolos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="introducao">
+            <h3>Elenco do Corinthians</h3>
+            <h1 class="timao-titulo">TIMÃO</h1>
+        </section>
+        <div class="bloco_branco">
+            <div class="bloco_cinza">
+                <p>Conheça os jogadores que compõem o elenco atual do Sport Club Corinthians Paulista na temporada.</p>
+
+                <h2>Goleiros</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">Hugo Souza</div>
+                    <div class="jogador-card">Matheus Donelli</div>
+                </div>
+
+                <h2>Defensores</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">Fagner</div>
+                    <div class="jogador-card">André Ramalho</div>
+                    <div class="jogador-card">Gustavo Henrique</div>
+                </div>
+
+                <h2>Meio-campistas</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">José Martínez</div>
+                    <div class="jogador-card">Rodrigo Garro</div>
+                    <div class="jogador-card">Charles</div>
+                </div>
+
+                <h2>Atacantes</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">Memphis Depay</div>
+                    <div class="jogador-card">Yuri Alberto</div>
+                    <div class="jogador-card">Talles Magno</div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Desenvolvido por <span id="desenvolvedores">Lucas Gabriel e Vitor Carvalho.</span></p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

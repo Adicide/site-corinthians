@@ -1,0 +1,26 @@
+.container_titulos {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.categoria_titulos {
+    margin-bottom: 30px;
+}
+
+.categoria_titulos h2 {
+    color: #D71E25;
+    border-bottom: 2px solid #D71E25;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+.categoria_titulos ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.categoria_titulos li {
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
