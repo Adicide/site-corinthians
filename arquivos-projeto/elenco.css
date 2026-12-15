@@ -1,3 +1,48 @@
+.bloco_cinza {
+    max-width: 75rem;
+}
+
+.elenco-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+    padding: 1.25rem 0;
+}
+
 .jogador-card {
+    background: #f4f4f4;
+    color: #222222;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+.jogador-nome {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 0.625rem;
     color: #D71E25;
+}
+
+.jogador-info {
+    list-style: none;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.jogador-info strong {
+    color: #D71E25;
+}
+
+.grupo-posicao {
+    margin-top: 1.875rem;
+}
+
+.grupo-posicao h2 {
+    text-align: center;
+}
+
+.nota-elenco {
+    font-size: 0.85rem;
+    margin-top: 1.875rem;
 }

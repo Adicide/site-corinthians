@@ -1,0 +1,22 @@
+.bloco_cinza {
+    text-align: left;
+}
+
+.bloco_cinza h2 {
+    text-align: center;
+    margin-top: 1.875rem;
+    margin-bottom: 0.9375rem;
+}
+
+.bloco_cinza h2:first-child {
+    margin-top: 0;
+}
+
+.bloco_cinza p {
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+}
+
+.bloco_cinza p:last-child {
+    margin-bottom: 0;
+}
