@@ -187,9 +187,13 @@
 }
 
 .mini-escudo {
-    width: 1.45rem;
-    height: 1.45rem;
+    width: 1.75rem;
+    height: 1.75rem;
     object-fit: contain;
+    background-color: #ffffff;
+    padding: 0.18rem;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
     flex-shrink: 0;
 }
 
@@ -388,9 +392,13 @@
 }
 
 .time-box img {
-    width: 2.15rem;
-    height: 2.15rem;
+    width: 2.5rem;
+    height: 2.5rem;
     object-fit: contain;
+    background-color: #ffffff;
+    padding: 0.25rem;
+    border-radius: 50%;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
     flex-shrink: 0;
 }
 
