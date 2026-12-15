@@ -6,7 +6,170 @@
     <meta name="author" content="Lucas Gabriel, Vitor Carvalho">
     <meta name="description" content="Site do Corinthians feito como projeto final da disciplina de Autoria Web.">
     <title>SPORT CLUB CORINTHIANS PAULISTA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="principal.css">
+    <style>
+        :root {
+            --preto-corinthians: #000000;
+            --branco-corinthians: #FFFFFF;
+            --vermelho-corinthians: #D90000;
+            --fonte-principal: 'Arial', sans-serif;
+            --fonte-titulos: 'Impact', sans-serif;
+        }
+
+        body {
+            font-family: var(--fonte-principal);
+            margin: 0;
+            background-color: var(--branco-corinthians);
+            color: var(--preto-corinthians);
+        }
+
+        header {
+            background-color: var(--preto-corinthians);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .logo-container img {
+            width: 80px;
+            height: auto;
+        }
+
+        .logo-text {
+            text-align: left;
+        }
+
+        .logo-text h2 {
+            font-family: var(--fonte-titulos);
+            color: var(--vermelho-corinthians);
+            margin: 0;
+            font-size: 1.2em;
+        }
+
+        .logo-text h1 {
+            font-family: var(--fonte-titulos);
+            color: var(--branco-corinthians);
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: var(--branco-corinthians);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--vermelho-corinthians);
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        #introducao {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .timao-titulo {
+            font-family: var(--fonte-titulos);
+            font-size: 4em;
+            color: var(--vermelho-corinthians);
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .bloco_branco {
+            background-color: var(--branco-corinthians);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .bloco_cinza {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .bloco_cinza p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: var(--preto-corinthians);
+            color: var(--branco-corinthians);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        #desenvolvedores {
+            color: var(--vermelho-corinthians);
+            font-weight: bold;
+        }
+
+        /* Novas seções adicionadas */
+        .destaques {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card-destaque {
+            background-color: var(--branco-corinthians);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card-destaque:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-destaque img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-top: 0;
+            color: var(--vermelho-corinthians);
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -23,10 +186,10 @@
 
         <nav>
             <ul>
-                <li><a href="historia.html">História</a></li>
-                <li><a href="titulos.html">Títulos</a></li>
-                <li><a href="elenco.html">Elenco</a></li>
-                <li><a href="idolos.html">Ídolos</a></li>
+                <li><a href="historia.html"><i class="fas fa-history"></i> História</a></li>
+                <li><a href="titulos.html"><i class="fas fa-trophy"></i> Títulos</a></li>
+                <li><a href="elenco.html"><i class="fas fa-users"></i> Elenco</a></li>
+                <li><a href="idolos.html"><i class="fas fa-star"></i> Ídolos</a></li>
             </ul>
         </nav>
     </header>
@@ -39,18 +202,43 @@
 
         <div class="bloco_branco">
             <div class="bloco_cinza">
-                <p>O Sport Club Corinthians Paulista, conhecido como Timão, foi fundado em 1º de setembro de 1910. 
-                Possui uma das maiores torcidas do Brasil, com milhões de torcedores espalhados pelo país. 
-                O estádio oficial é a Neo Química Arena, com capacidade para mais de 49 mil espectadores, 
-                e o clube tem uma rica história de títulos nacionais e internacionais, incluindo a 
-                Copa Libertadores da América.</p>
+                <p>O <strong>Sport Club Corinthians Paulista</strong>, carinhosamente chamado de <strong>Timão</strong>, foi fundado em 1º de setembro de 1910 por um grupo de operários. Com uma das torcidas mais apaixonadas do mundo, o Corinthians é conhecido por sua garra e raça em campo.</p>
+                <p>O clube possui uma das maiores estruturas do futebol brasileiro, incluindo a moderna <strong>Neo Química Arena</strong>, palco de jogos históricos. Além disso, o Corinthians é o primeiro clube brasileiro a conquistar o <strong>Mundial de Clubes da FIFA</strong>, em 2000, e o <strong>bicampeão</strong> em 2012.</p>
             </div>
         </div>
+
+        <!-- Nova seção de destaques -->
+        <section class="destaques">
+            <div class="card-destaque">
+                <img src="imgs/neo-quimica-arena.jpg" alt="Neo Química Arena">
+                <div class="card-content">
+                    <h3>Neo Química Arena</h3>
+                    <p>Conheça a casa do Timão, um dos estádios mais modernos da América Latina com capacidade para 49.205 torcedores.</p>
+                </div>
+            </div>
+
+            <div class="card-destaque">
+                <img src="imgs/torcida.jpg" alt="Torcida do Corinthians">
+                <div class="card-content">
+                    <h3>Fiel Torcida</h3>
+                    <p>A maior e mais apaixonada torcida do Brasil, conhecida por seu apoio incondicional em todos os jogos.</p>
+                </div>
+            </div>
+
+            <div class="card-destaque">
+                <img src="imgs/mundial.jpg" alt="Corinthians Campeão Mundial">
+                <div class="card-content">
+                    <h3>Campeão Mundial</h3>
+                    <p>O Corinthians é o primeiro time brasileiro a conquistar o Mundial de Clubes da FIFA (2000 e 2012).</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <p>Desenvolvido por <span id="desenvolvedores">Lucas Gabriel e Vitor Carvalho.</span></p> 
+        <p>Desenvolvido por <span id="desenvolvedores">Lucas Gabriel e Vitor Carvalho</span> | <i class="fas fa-heart" style="color: var(--vermelho-corinthians);"></i> Vai Corinthians!</p>
     </footer>
+
     <script src="main.js"></script>
 </body>
 </html>
