@@ -4,10 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Lucas Gabriel, Vitor Carvalho">
-    <meta name="description" content="Elenco atual do Corinthians em 2026, organizado por posições.">
+    <meta name="description" content="Elenco do Corinthians - site do projeto final.">
     <title>Elenco - SPORT CLUB CORINTHIANS PAULISTA</title>
     <link rel="stylesheet" href="principal.css">
     <link rel="stylesheet" href="elenco.css">
+    <style>
+        .elenco-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 20px; }
+        .jogador-card { background: #f4f4f4; padding: 15px; border-radius: 8px; text-align: center; }
+        .bloco_cinza { padding: 20px; }
+    </style>
 </head>
 <body>
     <header>
@@ -37,413 +42,34 @@
         </section>
         <div class="bloco_branco">
             <div class="bloco_cinza">
-                <p>Conheça os jogadores que compõem o elenco atual do Sport Club Corinthians Paulista na temporada de 2026, organizados por posição:</p>
+                <p>Conheça os jogadores que compõem o elenco atual do Sport Club Corinthians Paulista na temporada.</p>
 
-                <section class="grupo-posicao">
-                    <h2>Goleiros (GOL)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Hugo Souza</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> GOL</li>
-                                <li><strong>Altura:</strong> 1,96 m</li>
-                                <li><strong>Idade:</strong> 26 anos</li>
-                                <li><strong>Valor de mercado:</strong> €12 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Kauê</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> GOL</li>
-                                <li><strong>Altura:</strong> 1,92 m</li>
-                                <li><strong>Idade:</strong> 22 anos</li>
-                                <li><strong>Valor de mercado:</strong> €1 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Felipe Longo</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> GOL</li>
-                                <li><strong>Altura:</strong> 1,88 m</li>
-                                <li><strong>Idade:</strong> 21 anos</li>
-                                <li><strong>Valor de mercado:</strong> €500K</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
+                <h2>Goleiros</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">Hugo Souza</div>
+                    <div class="jogador-card">Matheus Donelli</div>
+                </div>
 
-                <section class="grupo-posicao">
-                    <h2>Zagueiros (ZAG)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Gustavo Henrique</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ZAG</li>
-                                <li><strong>Altura:</strong> 1,96 m</li>
-                                <li><strong>Idade:</strong> 33 anos</li>
-                                <li><strong>Valor de mercado:</strong> €600K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Gabriel Paulista</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ZAG</li>
-                                <li><strong>Altura:</strong> 1,87 m</li>
-                                <li><strong>Idade:</strong> 36 anos</li>
-                                <li><strong>Valor de mercado:</strong> €400K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">João Pedro Tchoca</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ZAG</li>
-                                <li><strong>Altura:</strong> 1,92 m</li>
-                                <li><strong>Idade:</strong> 22 anos</li>
-                                <li><strong>Valor de mercado:</strong> €4 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">André Ramalho</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ZAG</li>
-                                <li><strong>Altura:</strong> 1,82 m</li>
-                                <li><strong>Idade:</strong> 34 anos</li>
-                                <li><strong>Valor de mercado:</strong> €500K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Iago Machado</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ZAG</li>
-                                <li><strong>Altura:</strong> 1,87 m</li>
-                                <li><strong>Idade:</strong> 17 anos</li>
-                                <li><strong>Valor de mercado:</strong> €3 mi</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
+                <h2>Defensores</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">Fagner</div>
+                    <div class="jogador-card">André Ramalho</div>
+                    <div class="jogador-card">Gustavo Henrique</div>
+                </div>
 
-                <section class="grupo-posicao">
-                    <h2>Laterais Direitos (LD)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Matheuzinho</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> LD</li>
-                                <li><strong>Altura:</strong> 1,71 m</li>
-                                <li><strong>Idade:</strong> 26 anos</li>
-                                <li><strong>Valor de mercado:</strong> €10 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">João Vitor Jacaré</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> LD</li>
-                                <li><strong>Altura:</strong> 1,78 m</li>
-                                <li><strong>Idade:</strong> 19 anos</li>
-                                <li><strong>Valor de mercado:</strong> €300K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Pedro Milans</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Uruguai</li>
-                                <li><strong>Posição:</strong> LD</li>
-                                <li><strong>Altura:</strong> 1,71 m</li>
-                                <li><strong>Idade:</strong> 24 anos</li>
-                                <li><strong>Valor de mercado:</strong> €2 mi</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
+                <h2>Meio-campistas</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">José Martínez</div>
+                    <div class="jogador-card">Rodrigo Garro</div>
+                    <div class="jogador-card">Charles</div>
+                </div>
 
-                <section class="grupo-posicao">
-                    <h2>Laterais Esquerdos (LE)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Hugo Farias</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> LE</li>
-                                <li><strong>Altura:</strong> 1,79 m</li>
-                                <li><strong>Idade:</strong> 29 anos</li>
-                                <li><strong>Valor de mercado:</strong> €500K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Fabrizio Angileri</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Argentina</li>
-                                <li><strong>Posição:</strong> LE</li>
-                                <li><strong>Altura:</strong> 1,79 m</li>
-                                <li><strong>Idade:</strong> 32 anos</li>
-                                <li><strong>Valor de mercado:</strong> €400K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Matheus Bidu</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> LE</li>
-                                <li><strong>Altura:</strong> 1,72 m</li>
-                                <li><strong>Idade:</strong> 27 anos</li>
-                                <li><strong>Valor de mercado:</strong> €8 mi</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="grupo-posicao">
-                    <h2>Volantes (VOL)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Raniele</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> VOL</li>
-                                <li><strong>Altura:</strong> 1,84 m</li>
-                                <li><strong>Idade:</strong> 29 anos</li>
-                                <li><strong>Valor de mercado:</strong> €3 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Charles</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> VOL</li>
-                                <li><strong>Altura:</strong> 1,86 m</li>
-                                <li><strong>Idade:</strong> 30 anos</li>
-                                <li><strong>Valor de mercado:</strong> €500K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Allan</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> VOL</li>
-                                <li><strong>Altura:</strong> 1,72 m</li>
-                                <li><strong>Idade:</strong> 29 anos</li>
-                                <li><strong>Valor de mercado:</strong> €2 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">André</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> VOL</li>
-                                <li><strong>Altura:</strong> 1,83 m</li>
-                                <li><strong>Idade:</strong> 20 anos</li>
-                                <li><strong>Valor de mercado:</strong> €16 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Matheus Pereira</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> VOL</li>
-                                <li><strong>Altura:</strong> 1,83 m</li>
-                                <li><strong>Idade:</strong> 28 anos</li>
-                                <li><strong>Valor de mercado:</strong> €1,5 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Luiz Gustavo Bahia</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> VOL</li>
-                                <li><strong>Altura:</strong> 1,78 m</li>
-                                <li><strong>Idade:</strong> 20 anos</li>
-                                <li><strong>Valor de mercado:</strong> €400K</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="grupo-posicao">
-                    <h2>Meio-campistas (MC)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Alex Santana</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> MC</li>
-                                <li><strong>Altura:</strong> 1,82 m</li>
-                                <li><strong>Idade:</strong> 31 anos</li>
-                                <li><strong>Valor de mercado:</strong> €600K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Breno Bidon</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> MC</li>
-                                <li><strong>Altura:</strong> 1,78 m</li>
-                                <li><strong>Idade:</strong> 21 anos</li>
-                                <li><strong>Valor de mercado:</strong> €25 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">André Carrillo</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Peru</li>
-                                <li><strong>Posição:</strong> MC</li>
-                                <li><strong>Altura:</strong> 1,80 m</li>
-                                <li><strong>Idade:</strong> 35 anos</li>
-                                <li><strong>Valor de mercado:</strong> €600K</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="grupo-posicao">
-                    <h2>Meias (MEI)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Gui Amorim</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> MEI</li>
-                                <li><strong>Altura:</strong> 1,78 m</li>
-                                <li><strong>Idade:</strong> 18 anos</li>
-                                <li><strong>Valor de mercado:</strong> €800K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Rodrigo Garro</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Argentina</li>
-                                <li><strong>Posição:</strong> MEI</li>
-                                <li><strong>Altura:</strong> 1,74 m</li>
-                                <li><strong>Idade:</strong> 28 anos</li>
-                                <li><strong>Valor de mercado:</strong> €10 mi</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="grupo-posicao">
-                    <h2>Ponta Direita (PD)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Dieguinho</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> PD</li>
-                                <li><strong>Altura:</strong> 1,70 m</li>
-                                <li><strong>Idade:</strong> 19 anos</li>
-                                <li><strong>Valor de mercado:</strong> €5 mi</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <section class="grupo-posicao">
-                    <h2>Atacantes (ATA)</h2>
-                    <div class="elenco-grid">
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Memphis Depay</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Países Baixos</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,78 m</li>
-                                <li><strong>Idade:</strong> 32 anos</li>
-                                <li><strong>Valor de mercado:</strong> €6 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Jesse Lingard</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Inglaterra</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,75 m</li>
-                                <li><strong>Idade:</strong> 33 anos</li>
-                                <li><strong>Valor de mercado:</strong> €1,2 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Yuri Alberto</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,82 m</li>
-                                <li><strong>Idade:</strong> 25 anos</li>
-                                <li><strong>Valor de mercado:</strong> €23 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Vitinho</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,80 m</li>
-                                <li><strong>Idade:</strong> 33 anos</li>
-                                <li><strong>Valor de mercado:</strong> €700K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Kaio César</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,68 m</li>
-                                <li><strong>Idade:</strong> 22 anos</li>
-                                <li><strong>Valor de mercado:</strong> €5 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogo rador-nome">Zakaria Labyad</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Marrocos</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,75 m</li>
-                                <li><strong>Idade:</strong> 33 anos</li>
-                                <li><strong>Valor de mercado:</strong> €400K</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Pedro Raul</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,93 m</li>
-                                <li><strong>Idade:</strong> 30 anos</li>
-                                <li><strong>Valor de mercado:</strong> €1,2 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Gui Negão</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,85 m</li>
-                                <li><strong>Idade:</strong> 19 anos</li>
-                                <li><strong>Valor de mercado:</strong> €5 mi</li>
-                            </ul>
-                        </article>
-                        <article class="jogador-card">
-                            <h3 class="jogador-nome">Kayke</h3>
-                            <ul class="jogador-info">
-                                <li><strong>País:</strong> Brasil</li>
-                                <li><strong>Posição:</strong> ATA</li>
-                                <li><strong>Altura:</strong> 1,83 m</li>
-                                <li><strong>Idade:</strong> 21 anos</li>
-                                <li><strong>Valor de mercado:</strong> €1,5 mi</li>
-                            </ul>
-                        </article>
-                    </div>
-                </section>
-
-                <p class="nota-elenco">Nota: elenco referente à temporada de 2026, com altura, idade e valor de mercado de cada jogador.</p>
+                <h2>Atacantes</h2>
+                <div class="elenco-grid">
+                    <div class="jogador-card">Memphis Depay</div>
+                    <div class="jogador-card">Yuri Alberto</div>
+                    <div class="jogador-card">Talles Magno</div>
+                </div>
             </div>
         </div>
     </main>

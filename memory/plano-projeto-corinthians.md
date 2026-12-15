@@ -21,14 +21,14 @@ O objetivo é organizar e estruturar o projeto final da disciplina de Autoria We
 
 ## Implementação Detalhada
 
-### 1. Organização e Semântica (CONCLUÍDA)
+### 1. Organização e Semântica
 *   **Menu Horizontal:** Implementar navegação responsiva em todas as páginas.
 *   **Imagens:** Manter a pasta `imgs/` organizada (logos, fotos de fundo, fotos de jogadores se houver).
 *   **Tabela:** Utilizar na página de Títulos para organizar cronologicamente ou por categoria (Internacional, Nacional, Estadual).
 *   **Formulário:** Criar em uma página de "Contato" ou "Cadastro".
 *   **Código:** Aplicar HTML5 semântico (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), CSS flexbox/grid para alinhamento.
 
-### 2. Conteúdo (Dados fornecidos) - PRÓXIMA ETAPA
+### 2. Conteúdo (Dados fornecidos)
 *   **História:** Utilizar os textos fornecidos ("FUNDAÇÃO" até "CRISE FINANCEIRA ATUAL").
 *   **Elenco:** Organizar os dados dos jogadores fornecidos por posição em *cards* ou *tabela* dentro da página de Elenco.
 *   **Ídolos:** Utilizar as descrições detalhadas fornecidas para cada ídolo na página correspondente.
@@ -44,5 +44,6 @@ O objetivo é organizar e estruturar o projeto final da disciplina de Autoria We
 
 ---
 **Próximos passos:**
-1. Preenchimento das páginas com os dados fornecidos (História, Elenco, Ídolos).
-2. Verificação e ajustes finais.
+1. Aprovação deste plano.
+2. Criação da estrutura de tabelas e formulário.
+3. Distribuição das tarefas aos agentes para preenchimento de cada página com os dados fornecidos.
